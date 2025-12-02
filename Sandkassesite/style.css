@@ -1,0 +1,385 @@
+/* ---------- TOPBAR ---------- */
+
+.topbar {
+  background-color: #eebdcf;
+  border: 3px solid #28508a;
+  border-radius: 4px;
+  max-width: 1280px;
+  margin: 10px auto 0;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 24px;
+  font-family: "League Gothic", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.logo-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #215aaf;
+}
+
+.topbar-title {
+  flex: 1;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #28508a;
+  font-family: "League Gothic", sans-serif;
+}
+
+.topbar-menu {
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #28508a;
+  font-family: "League Gothic", sans-serif;
+}
+
+/* ---------- HERO ---------- */
+
+.hero {
+  margin: 10px auto 0;
+  max-width: 1280px;
+}
+
+/* Billedet */
+.hero-image {
+  position: relative;
+  height: 420px;
+  background-image: url("img/Hero_Gæsten.JPG");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Mørk overlay */
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.25),
+    rgba(0, 0, 0, 0.45)
+  );
+}
+
+/* Hero-tekst */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 80px;
+  color: #ffffff;
+}
+
+/* Hero overskrift */
+.hero-heading {
+  font-family: "Abhaya Libre", serif;
+  font-weight: 800;
+  font-size: 25px;
+  line-height: 1.5;
+  max-width: 900px;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+/* Knap */
+.hero-button {
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 25px;
+  background-color: #eebdcf;
+  border: 3px solid #28508a;
+  color: #28508a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  font-family: "Merriweather", serif;
+}
+
+/* ---------- INFO-SEKTION ---------- */
+
+/* Hele sektionen */
+.info-section {
+  background-color: #fff8dc;
+  padding: 40px 0 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Wrapper */
+.info-wrapper {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  width: 100%;
+}
+
+.info-image,
+.info-box {
+  flex: 1;
+}
+
+.info-image img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+/* Tekstboksen */
+.info-box {
+  background-color: #e5b9c9;
+  padding: 24px 32px;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Typografi */
+.info-title {
+  font-family: "Abhaya Libre", serif;
+  font-weight: 800;
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.info-subtitle {
+  font-family: "Merriweather", serif;
+  font-size: 15px;
+  font-weight: 300;
+  margin-bottom: 14px;
+}
+
+.info-text {
+  font-family: "Merriweather", serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ---------- GALLERY-SEKTION ---------- */
+
+.gallery-section {
+  text-align: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.gallery-title {
+  font-family: "Merriweather", serif;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-areas:
+    "left top top"
+    "left bottom-left bottom-right";
+  grid-template-columns: 1.1fr 1fr 1fr;
+  grid-auto-rows: 300px;
+  gap: 1rem;
+  width: 100%;
+}
+
+.gallery-item {
+  width: 100%;
+  height: 100%;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.gallery-item-tall {
+  grid-area: left;
+  height: 618px;
+}
+
+.gallery-item-wide {
+  grid-area: top;
+  /* height: 335px; */
+}
+
+.gallery-item-bottom-left {
+  grid-area: bottom-left;
+}
+
+.gallery-item-bottom-right {
+  grid-area: bottom-right;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* ---------- MOBIL LAYOUT (WIREFRAME) ---------- */
+@media (max-width: 800px) {
+  /* WRAPPER */
+  .page-wrapper {
+    padding: 0 12px;
+  }
+
+  /* TOPBAR */
+  .topbar {
+    max-width: 100%;
+    margin: 8px 0 0;
+    border-radius: 8px;
+  }
+
+  .topbar-inner {
+    padding: 8px 10px;
+  }
+
+  .logo img {
+    height: 28px;
+    width: auto;
+    display: block;
+  }
+
+  .topbar-title,
+  .topbar-menu {
+    font-size: 20px;
+  }
+
+  /* HERO */
+  .hero {
+    max-width: 100%;
+    margin: 12px 0 24px;
+  }
+
+  .hero-image {
+    height: 320px;
+    border-radius: 10px;
+  }
+
+  .hero-overlay {
+    padding: 0 20px;
+  }
+
+  .hero-heading {
+    font-size: 20px;
+    line-height: 1.4;
+    max-width: 100%;
+  }
+
+  .hero-button {
+    font-size: 13px;
+    padding: 8px 22px;
+  }
+
+  /* ---------- INFO-SEKTION ---------- */
+
+  .info-section {
+    max-width: 100%;
+    padding: 12px 0 24px;
+  }
+
+  .info-wrapper {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .info-box {
+    order: 1;
+    width: 100%;
+    padding: 16px 18px;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .info-title {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .info-subtitle {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .info-text {
+    font-size: 14px;
+  }
+
+  .info-image {
+    order: 2;
+    width: 100%;
+  }
+
+  .info-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  /* ---------- GALLERY (2x2) ---------- */
+
+  .gallery-section {
+    max-width: 100%;
+    padding: 24px 0 40px;
+  }
+
+  .gallery-wrapper {
+    max-width: 100%;
+  }
+
+  .gallery-title {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 150px;
+    gap: 10px;
+    grid-template-areas: none;
+  }
+
+  .gallery-item,
+  .gallery-item-tall,
+  .gallery-item-wide,
+  .gallery-item-bottom-left,
+  .gallery-item-bottom-right {
+    grid-area: auto;
+    width: 100%;
+    height: 100%;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}
